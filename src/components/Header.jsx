@@ -1,15 +1,33 @@
 import React from "react";
+import { NavLink } from "react-router";
 
 const Header = () => {
+  const menuLinks = (
+    <>
+      <li>
+        <NavLink to="/">Home</NavLink>
+      </li>
+      <li>
+        <NavLink to="/games">Games</NavLink>
+      </li>
+      <li>
+        <NavLink to="/profile">Profile</NavLink>
+      </li>
+    </>
+  );
 
-  const menuLinks = <>
-    
-  </>
+  const menuLinksAuth = (
+    <>
+      <li>
+        <NavLink to="/login">Login/Register</NavLink>
+      </li>
+    </>
+  );
   return (
     <div className="navbar bg-base-100 shadow-sm">
       <div className="navbar-start">
         <div className="dropdown">
-          <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
+          <div tabIndex={0} role="button" className="btn btn-ghost md:hidden">
             <svg
               xmlns="http://www.w3.org/2000/svg"
               className="h-5 w-5"
@@ -29,12 +47,19 @@ const Header = () => {
           <ul
             tabIndex="-1"
             className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow"
-          ></ul>
+          >
+            {menuLinks}
+          </ul>
         </div>
         <a className="btn btn-ghost text-xl">daisyUI</a>
       </div>
       <div className="navbar-end">
-        <ul className="menu menu-horizontal px-1"></ul>
+        <ul className="menu menu-horizontal px-1 hidden md:flex">
+          {menuLinks}
+        </ul>
+        <ul className="menu menu-horizontal px-1">
+          {menuLinksAuth}
+        </ul>
       </div>
     </div>
   );
