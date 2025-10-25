@@ -25,7 +25,7 @@ const AuthProvider = ({ children }) => {
     return createUserWithEmailAndPassword(auth, email, password);
   };
 
-  const signInUEP = (email, password) => {
+  const logInUEP = (email, password) => {
     setUserLoading(true);
     return signInWithEmailAndPassword(auth, email, password);
   };
@@ -56,7 +56,7 @@ const AuthProvider = ({ children }) => {
     setUser(auth.currentUser);
   };
 
-  const signout = () => {
+  const logOut = () => {
     setUserLoading(true);
     return signOut(auth);
   };
@@ -64,8 +64,8 @@ const AuthProvider = ({ children }) => {
   const passwordReset = async (email, actionCodeSettings) => {
     return sendPasswordResetEmail(auth, email, actionCodeSettings)
     .then(() => {
-      toast.warning("Password reset email will be send. Please check your gmail inbox or spam tab.")
-      window.location.href = "https://mail.google.com/";
+      toast.info("Password reset email will be send. Please check your gmail inbox or spam tab.")
+      window.location.href = "https://mail.google.com/mail/u/0/#spam";
     });
   };
 
@@ -85,12 +85,12 @@ const AuthProvider = ({ children }) => {
     userLoading,
     setUserLoading,
     createUEP,
-    signInUEP,
+    logInUEP,
     passwordReset,
     createUG,
     updateUser,
     reloadUser,
-    signout,
+    logOut,
   };
 
   return <AuthContext value={authInfo}>{children}</AuthContext>;

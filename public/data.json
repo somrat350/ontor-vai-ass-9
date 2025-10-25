@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "Player Unknowns Battle Ground: PUBG",
+    "image": "https://play-lh.googleusercontent.com/EgZ6v0EAothJJX6dcnzJ7dIosXmZhlIpUCUIJMyIhbxw0AOYiUangj1LcyU7Vt3tCfiQtCKmlY-pnTW3yO4krA=w2560-h1440-rw",
+    "category": "FPS",
+    "downloadLink": "https://www.pubgmobile.com/en-US/home.shtml",
+    "description": "PUBG Mobile is a fast-paced battle royale game where players fight for survival, strategy, and victory on dynamic maps. Drop into diverse terrains, scavenge weapons and gear, and outsmart opponents in intense 100-player matches. Form squads with friends, execute tactical maneuvers, and become the last survivor standing to claim the Chicken Dinner.",
+    "ratings": "4.5",
+    "developer": "Krafton"
+  },
+  {
+    "id": 2,
+    "name": "Call of Duty: Mobile",
+    "image": "https://play-lh.googleusercontent.com/qSl0aQ-tQiBC_Ut0MC3n-I3HTgQsDQ52XUq_cnfu5rq9kyDSBs2vneGXZZ-PhVv8yb22=w2560-h1440-rw",
+    "category": "FPS",
+    "downloadLink": "https://www.callofduty.com/mobile",
+    "description": "Call of Duty: Mobile delivers authentic COD action with multiplayer, battle royale, and zombies modes. Experience classic maps, weapons, and operators from the franchise. Engage in fast-paced 5v5 matches, massive battle royale with vehicles, and thrilling zombie survival. Customize loadouts, unlock skins, and climb competitive ranks with friends worldwide.",
+    "ratings": "4.6",
+    "developer": "Activision"
+  },
+  {
+    "id": 3,
+    "name": "Genshin Impact",
+    "image": "https://play-lh.googleusercontent.com/SYpVTbN4Nd08YpPFobzs0XfIdRIEVKwPiy7JFBTQM2X08tbJsPDkcusEhcctwB-Fons6CLRVmF_PkNBgt0vk6A=w526-h296-rw",
+    "category": "RPG",
+    "downloadLink": "https://genshin.hoyoverse.com/",
+    "description": "Genshin Impact is an open-world action RPG set in the breathtaking world of Teyvat. Explore seven nations, each tied to an elemental power. Collect unique characters with elemental abilities, solve intricate puzzles, and battle formidable enemies. Uncover the mystery of your lost twin sibling in this epic adventure filled with stunning visuals and orchestral soundtrack.",
+    "ratings": "4.7",
+    "developer": "miHoYo"
+  },
+  {
+    "id": 4,
+    "name": "Clash of Clans",
+    "image": "https://play-lh.googleusercontent.com/T2TdrIPn3070GtzzGxDz0ReEriCRi49fuhMMIlP4LyCe8lCdvhaqZ1QDeF9ObsFdxw=w526-h296-rw",
+    "category": "Strategy",
+    "downloadLink": "https://clashofclans.com/",
+    "description": "Clash of Clans is the ultimate mobile strategy game where you build your village, train troops, and battle millions of players worldwide. Design unbreakable bases, form powerful clans, and wage epic clan wars. Upgrade heroes, unlock new troops, and compete in Clan Games and Clan War Leagues for glory and rewards.",
+    "ratings": "4.6",
+    "developer": "Supercell"
+  },
+  {
+    "id": 5,
+    "name": "Candy Crush Saga",
+    "image": "https://play-lh.googleusercontent.com/aR1AgNDFFrXg6FuC4qVaWbZCwTMwB9gSHd5zVpJ827RlVj07iKrRjwAGJdDCZ9_9cBdd=w2560-h1440-rw",
+    "category": "Puzzle",
+    "downloadLink": "https://www.king.com/games/candy-crush-saga",
+    "description": "Candy Crush Saga is the world's most popular match-3 puzzle game with over 10,000 levels of sweet challenges. Match colorful candies, use powerful boosters, and solve addictive puzzles to progress through the Candy Kingdom. Compete with friends, complete daily quests, and collect delicious rewards in this timeless casual gaming masterpiece.",
+    "ratings": "4.5",
+    "developer": "King"
+  },
+  {
+    "id": 6,
+    "name": "Among Us",
+    "image": "https://play-lh.googleusercontent.com/wb_2HVJfRNz0-dA4nu1ofLKkmMBAbfaKiUASemy0elVErJHueBnFTPVGMOpbZJrEuw=w526-h296-rw",
+    "category": "Social Deduction",
+    "downloadLink": "https://www.innersloth.com/games/among-us/",
+    "description": "Among Us is the viral social deduction game where crewmates complete tasks while secretly identifying impostors among them. Vote out suspicious players, perform sabotages, and engage in hilarious discussions. Play with 4-15 friends across various maps with unique tasks. Perfect for parties, the game combines strategy, deception, and laughter in short, intense rounds.",
+    "ratings": "4.4",
+    "developer": "Innersloth"
+  },
+  {
+    "id": 7,
+    "name": "Fortnite",
+    "image": "https://play-lh.googleusercontent.com/VEf1o_kEvmwj6-UzpfcOJNfsxiRdWP-Q8tRgAZagJHae-SMKsJnMNkbMtaxSnL9srK8p=w526-h296-rw",
+    "category": "Battle Royale",
+    "downloadLink": "https://www.epicgames.com/fortnite/en-US/mobile",
+    "description": "Fortnite delivers explosive battle royale action with building mechanics and vibrant graphics. Drop into the Island, gather resources, build defensive structures, and eliminate opponents. Team up in Duos, Trios, or Squads. Enjoy seasonal events, live concerts, and creative mode. The game constantly evolves with new weapons, vehicles, and collaborations with popular brands.",
+    "ratings": "4.3",
+    "developer": "Epic Games"
+  },
+  {
+    "id": 8,
+    "name": "Subway Surfers",
+    "image": "https://play-lh.googleusercontent.com/aRRu8u4--Ssh6rtXEeZYKvc-mK6x_xoAOssFP_v0JJrGZp0VgO9jXWEh2bDyZT30Ww=w526-h296-rw",
+    "category": "Endless Runner",
+    "downloadLink": "https://subwaysurfers.com/",
+    "description": "Subway Surfers is the endless runner phenomenon with over 3 billion downloads. Dash through subway tracks, dodge trains and obstacles, and collect coins while being chased by the inspector. Unlock vibrant characters, hoverboards, and upgrade power-ups. Travel through global cities with weekly hunts, daily challenges, and special events for endless fun.",
+    "ratings": "4.6",
+    "developer": "SYBO Games"
+  },
+  {
+    "id": 9,
+    "name": "Minecraft",
+    "image": "https://play-lh.googleusercontent.com/ZyZWAOWYsXEXw8NTQIe-fQFike-OaIN123c_TqjNHHWn5izcKrpFAEP8pcBlyrARAlg-=w526-h296-rw",
+    "category": "Sandbox",
+    "downloadLink": "https://www.minecraft.net/en-us",
+    "description": "Minecraft is the ultimate sandbox game where creativity knows no bounds. Mine resources, craft tools, and build incredible structures in a blocky 3D world. Survive against monsters at night, explore vast biomes, and play with friends in multiplayer. Create redstone contraptions, embark on adventures, or build your dream world in this timeless classic.",
+    "ratings": "4.7",
+    "developer": "Mojang Studios"
+  },
+  {
+    "id": 10,
+    "name": "Roblox",
+    "image": "https://play-lh.googleusercontent.com/lC6KlHUFjerfg5uMJosB8dLQN2FZWx1yTK8D5tqpCFPw3UpMwkAa2Pp0EiH9qJWiQdtbyZJjYiswlJERPtXKjw=w526-h296-rw",
+    "category": "Platform",
+    "downloadLink": "https://www.roblox.com/",
+    "description": "Roblox is the world's largest user-generated gaming platform with millions of games created by the community. Play obbies, tycoons, role-playing games, and battle royales. Create your own games using Roblox Studio, customize avatars, and trade virtual items. Connect with friends across the globe in this massively multiplayer online entertainment experience.",
+    "ratings": "4.4",
+    "developer": "Roblox Corporation"
+  },
+  {
+    "id": 11,
+    "name": "Asphalt 9: Legends",
+    "image": "https://play-lh.googleusercontent.com/BJ-Lb_kL7F_RcKl2F1p9m3CdXryDgUQHd5C0dg8H7D0_nxoMpN702UrOX8GLhx-FC-lxT7FZ7L5f4ySLoxy2=w526-h296-rw",
+    "category": "Racing",
+    "downloadLink": "https://asphalt9.com/",
+    "description": "Asphalt 9: Legends offers hyper-realistic racing with stunning graphics and 80+ licensed supercars. Race through 200+ tracks across 9 global locations. Master nitro-charged drifts, perform spectacular jumps, and engage in thrilling multiplayer races. Upgrade vehicles, unlock new cars, and compete in Grand Prix events to become the ultimate asphalt legend.",
+    "ratings": "4.5",
+    "developer": "Gameloft"
+  },
+  {
+    "id": 12,
+    "name": "Brawl Stars",
+    "image": "https://play-lh.googleusercontent.com/cAMbf_81vARk2fvsqk_ZxeobTb5Gxl7nFkIDRPIsnTsyI5L69zuTYueC4gSZopCSuXQ=w526-h296-rw",
+    "category": "MOBA",
+    "downloadLink": "https://brawlstars.com/",
+    "description": "Brawl Stars is Supercell's fast-paced 3v3 multiplayer action game with unique brawlers. Battle in various modes like Gem Grab, Showdown, and Brawl Ball across vibrant arenas. Upgrade brawlers, unlock gadgets and star powers, and form clubs with friends. Collect trophies, participate in events, and master 3-minute matches for non-stop brawling fun.",
+    "ratings": "4.6",
+    "developer": "Supercell"
+  }
+]
